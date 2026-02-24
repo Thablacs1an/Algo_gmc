@@ -1,0 +1,35 @@
+ALGORITHM sentence_count
+VAR
+    sentence: STRING
+    sentence_lenght:INTEGER
+BEGIN
+   FOR i FROM 0 TO N - 1 STEP step 1 DO
+   IF(sentence[i]!==" ") THEN
+    sentence_lenght := sentence_lenght + 1
+    END_IF 
+   END_FOR
+END
+ALGORITHM word_count
+VAR
+    sentence: STRING
+    word_count: INTEGER := 1
+BEGIN
+   FOR i FROM 0 TO N - 1 STEP 1 DO
+   IF (sentence[i]== " ") THEN
+   word_count := word_count + 1
+   END_IF
+   END_FOR
+END
+
+ALGORITHM vowel_count
+VAR  
+    sentence: STRING
+    vowel_count: INTEGER :=0
+    vowels: STRING := "aeiouAEIOU"
+BEGIN 
+     FOR i FROM 0 TO N - 1 STEP step  DO
+        IF (vowels.instruction(sentence[i])) THEN
+        vowel_count := vowel_count + 1
+        END_IF
+     END_FOR
+     END
